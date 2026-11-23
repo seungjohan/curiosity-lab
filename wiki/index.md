@@ -11,6 +11,8 @@ tag: system
 
 # Index
 
+> 🖥 **Start here:** [[os|OS Dashboard]] shows the live state of every layer.
+
 A personal vault for researching whatever I'm curious about — the AI industry and job market, cooking, music, language, planting, endurance sport — and letting that research turn into ideas, projects, and writing.
 
 Everything moves through one loop:

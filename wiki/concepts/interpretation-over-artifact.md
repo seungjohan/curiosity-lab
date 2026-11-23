@@ -11,6 +11,7 @@ Treating the user's *meaning, relationship, or reaction* as the primary object o
 
 <!-- AUTO-INSTANCES:START -->
 ## Instanced by (auto-generated)
+- [[../ideation/Careerbook - One Space per Application, One Thread per Outreach]] (career)
 - [[../ideation/Chronicle - Personal Topic Timeline]] (product)
 - [[../ideation/Company Fit Finder - Where to Work]] (system)
 - [[../ideation/Connecting the Dots - Non-Obvious Links Between Notes and People]] (system)

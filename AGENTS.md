@@ -1,6 +1,34 @@
-# Agentic OS: Unified Research & Ideation Manual
+# Personal AI OS: Unified Research & Ideation Manual
 
-This workspace is a combined engine for fact-based research (observing/mapping) and business ideation/prototyping (synthesizing/acting). It utilizes the GStack framework globally in Cursor/Gemini for execution tasks and Obsidian for visual organization.
+## 🧭 What this is
+
+**A personal AI operating system for one person: the owner.** It is not a product and not a template for other people. It is the system through which the owner and their AI agents brainstorm, research, manage ideas and projects, and reflect, all in one place and in a systematic way.
+
+- **The owner supplies the meaning.** Curiosity, taste, complaints, judgments, and the reasons ideas get killed. These are the irreplaceable inputs, and the vault exists to capture and build up them.
+- **The AI supplies the system work.** Structuring, linking, researching, drafting specs, writing code, keeping logs. Any agent (Claude, Gemini, Codex, …) that reads this manual can run the OS.
+- **The flow is the owner's and is preserved.** The thinking flow (stream → sparks → ideas → board) and the building flow (spec → project → code → log) below are the current, working version. Improve them; never remove or reorder them without the owner asking.
+
+> Origin of this framing: BZCF post (2026-11), saved in `raw/` as `bzcf-meaning-over-systems.md`. As AI gets able to design systems itself, the human part that lasts is defining what matters to you, so this OS is built to serve that.
+
+### OS layers (the existing parts, named as one system)
+
+| Layer | Role | Where it lives |
+|---|---|---|
+| **Input** | Raw thoughts and sources, no standards on the owner | `wiki/stream.md`, `wiki/ideation/sparks.md`, `/raw/` |
+| **Memory** | Structured knowledge the agents can use | `wiki/research/`, `wiki/concepts/`, `wiki/index.md` |
+| **Thinking** | Brainstorming and cross-domain connection | Connect pass, `LINKING.md`, `scripts/build_connections.py` |
+| **Decisions** | Idea lifecycle and the "Stop and Think" gate | `wiki/ideation/ideation.md` (board + Graveyard) |
+| **Execution** | Specs, PRDs, and code projects | `wiki/projects/`, `scripts/`, `~/Cursor/*` via `/new-project` |
+| **Reflection** | What happened and why, fed back into the loop | `wiki/log.md`, `lifecycle_reason:`, 💭 Reflection sections |
+| **Agents & skills** | The workers that run each layer | GStack skills, `~/.claude/skills/` (e.g. `new-project`), agent memory |
+
+**Dashboard:** `wiki/os.md` shows every layer's live state (Dataview). Start sessions there.
+
+**Rule for growing the OS:** when the owner repeats a task by hand, turn it into a skill or script for the right layer (as `/new-project` was). New machinery is added only when the volume calls for it (see the stream upgrade note below).
+
+## ⚙️ Tooling
+
+The OS uses the GStack framework globally (Claude Code, Cursor, Gemini) for execution tasks and Obsidian for visual organization.
 
 ## 📁 Repository Conventions
 
@@ -41,14 +69,29 @@ category: inspiration
 
 One unified loop for everything the user is curious about. **Career is a research category, not a separate track** — its purpose is understanding the AI/job market to find the right role. Outputs are diverse: startup ideas, career decisions, writing.
 
-**Capture → Research → Synthesize → Ideate → Build → Reflect ↺**
+**Capture → Research → Synthesize → Ideate → Design → Build → Review → Reflect ↺**
 
 1. **Capture (`wiki/stream.md`, `/raw/`)**: `stream.md` is the front door for the user's own raw, unorganized thoughts on any topic — append-only, newest first, **zero structure required of the user**. `/raw/` holds immutable external source material (videos, articles, quotes, datasets).
 2. **Research (`wiki/research/{category}/`)**: Fact-gathering and structuring, any category. Every note starts with a "Key Takeaway" callout.
 3. **Synthesize (`wiki/concepts/`)**: The bridge from Research to Ideation. Tag each note with the concept atoms it instances; notes from *different categories* sharing an atom are the raw material for new ideas. This stage is where cross-domain insight is produced deliberately instead of by memory. See `LINKING.md`.
 4. **Ideate (`wiki/ideation/`)**: Candidates graduate onto the board (`ideation.md`) with a status; strong ones move to specs.
-5. **Build (`wiki/projects/` → `scripts/`)**: Formulate specs/PRDs (`template.md`) past the "Stop and Think" gate, then write execution code.
-6. **Reflect (`wiki/log.md`)**: Record outcomes *and feed learnings back* into research and ideation — the loop closes here; the log is not just an archive.
+5. **Design (`wiki/projects/`)**: Turn the idea into concrete, detailed steps and a spec/PRD (`template.md`) here in the vault. The **final confirmation** to build is the owner's, past the "Stop and Think" gate.
+6. **Build (`~/Cursor/<name>`, its own git repo)**: Start it with `/new-project`, then record the path in the idea note's `repo:` field and set `lifecycle: building`. Small vault-only tools still go in `scripts/`.
+7. **Review (`wiki/reviews/products/`)**: While building and after shipping, `/review-product` checks the build against its **root stem** (problem, thesis, why the owner cares) from a third-person, CEO-level view, flags drift, and proposes the next iteration. It writes only into the vault, never into the repo's code.
+8. **Reflect (`wiki/reviews/cycles/`, `wiki/log.md`)**: Record outcomes *and feed learnings back* into research and ideation. The loop closes here; the log is not just an archive.
+
+### The review cycle (how the loop turns)
+
+**On demand, not on a schedule.** The owner runs a review when they want one; projects don't move at a steady pace. Each cycle covers everything since the previous review. It works like a sprint review: **the agent writes the facts, the owner writes the judgments, the agent applies them.**
+
+| Loop | Improves | When | How |
+|---|---|---|---|
+| **Product** | each build vs. its root idea | during a review cycle, only for building projects with new commits since their last product review; or any time via `/review-product <name>` | → `wiki/reviews/products/<project>/YYYY-MM-DD.md` (verdict: on-track · drifting · off-root · stalled) |
+| **Ideas** | which ideas push, park or die | every review cycle | `/review-cycle` prefills `wiki/reviews/cycles/YYYY-MM-DD.md` → the owner fills in the ✍️ lines in Obsidian → `/review-cycle apply` |
+| **System** | the OS itself | every 4th review | friction collects in `wiki/os-backlog.md`; build the top 1–2 items |
+| **Self** | what the owner cares about | once 4+ reviews have signals | the owner's "kept coming back to" lines collect in `wiki/reviews/self/signals.md`; a "Who I am now" page is drafted from them, the owner edits it |
+
+Rules: never answer a review question for the owner. Accepted product iteration items are the **only** thing this OS writes into a project repo, and only into its backlog. The System and Self turns are counted in reviews, not calendar time, and get built only after 4 reviews exist (OS Backlog #3).
 
 ### Idea lifecycle
 
@@ -65,6 +108,8 @@ Every idea/project note carries a **`lifecycle:`** frontmatter field (distinct f
 | `shipped` | launched / live |
 | `parked` | paused — **requires `lifecycle_reason:`** + a revisit trigger |
 | `killed` | abandoned — **requires `lifecycle_reason:`** (the post-mortem) |
+
+**`last_touched:`** (YYYY-MM-DD) sits next to `lifecycle:` and records the date the *idea itself* last moved: new research, a decision, a lifecycle change, or the owner's new thinking. **Agents update it only for real progress, never for renames, link repointing, concept-block regeneration or copying notes elsewhere.** The OS Dashboard (`wiki/os.md`) uses it to flag ideas going stale.
 
 **The kill/park reason is the Reflect step made concrete.** A killed idea without a reason is wasted learning; the *why it died* is the reusable, cross-domain insight. All `parked`/`killed` ideas are listed with their reason in the Graveyard section of `wiki/ideation/ideation.md`.
 

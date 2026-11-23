@@ -5,6 +5,8 @@ tag: projects
 created: 2026-06-15
 status: active
 lifecycle: researching   # spark | researching | validated | building | shipped | parked | killed
+last_touched: YYYY-MM-DD   # date the idea itself last moved (not link/rename cleanups)
+repo:                    # build folder once building, e.g. ~/Cursor/<name>; /review-product reads it
 concepts: []             # atoms this instances (see LINKING.md); leave [] until known
 # lifecycle_reason: ""   # REQUIRED when lifecycle is parked or killed — the post-mortem
 ---

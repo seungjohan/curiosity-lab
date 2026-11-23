@@ -44,6 +44,7 @@ A central hub for listing and categorizing startup and side project ideas.
 | [[Ieum - One Line per Person, Before and After Every Meeting\|Ieum]] | Productivity / AI | Granola, Plaud, Attio, Day AI | spark | One visual line per person or client, from cold email to follow-up; every meeting has before (brief), during (notes) and after (my takeaways). Online and offline. |
 | [[Atlas - One Map Over Every App\|Atlas]] | Productivity / Visual Tools | Heptabase, Kosmik, Obsidian Canvas, Miro, n8n | building | One visual canvas whose nodes link to live files in Obsidian, Notion, Figma, GitHub and more; switch layouts between mind map, workflow, process and 0→1 product journey. |
 | [[Chronicle - Personal Topic Timeline\|Chronicle]] | Productivity / Tooling | Timeline (defunct), Instapaper, Readwise, Are.na | researching | Archive any topic by time through your own frame: paste a URL → auto title/keywords/summary, category pages, hashtags, scoped search — read a subject's 연대기 and analyze the trend. |
+| [[Careerbook - One Space per Application, One Thread per Outreach\|Careerbook]] | Career / Productivity | Huntr, Teal, Simplify, JobSync, BragBook | spark | One space with history per application and per cold-mail/coffee-chat thread, a company watchlist with open-position alerts, and one career timeline (offers, negotiation, salary) to review and get feedback from. |
 
 ## 🪦 Graveyard & Parked
 

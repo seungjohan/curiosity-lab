@@ -6,6 +6,8 @@ created: 2026-09-04
 industry: Productivity / Tooling
 status: active
 lifecycle: building
+last_touched: 2026-11-19
+repo: ~/Cursor/constellate
 concepts: [interpretation-over-artifact, bridging-structural-holes, high-signal-filter]
 topic:
 - PRD
@@ -553,7 +555,7 @@ One user — measure usefulness, not scale.
 
 <!-- AUTO-CONCEPTS:START -->
 ### 🔀 Concepts (auto-generated — do not edit)
-- **interpretation-over-artifact** → [[../../ideation/Chronicle - Personal Topic Timeline]] (product), [[../../ideation/Company Fit Finder - Where to Work]] (system), [[../../ideation/Connecting the Dots - Non-Obvious Links Between Notes and People]] (system), [[../../ideation/Finding What You Like - Rekindling Passion & Curiosity]] (system), [[../../ideation/Ieum - One Line per Person, Before and After Every Meeting]] (product), [[../../ideation/Insight Capture - Your Interpretation Over the Source File]] (product), [[../../ideation/Keep in Touch - Relationship Chronicle]] (system), [[../../ideation/Private Space - The Bedroom Moved Online]] (music), [[../../ideation/Show Your Way - Instagram for Personal Methods]] (consumer), [[Chronicle_prd]] (product), [[../../research/career/Creative-Tech-Trends]] (career), [[../../research/vibecoding/karpathy-llm-wiki]] (vibecoding)
+- **interpretation-over-artifact** → [[../../ideation/Careerbook - One Space per Application, One Thread per Outreach]] (career), [[../../ideation/Chronicle - Personal Topic Timeline]] (product), [[../../ideation/Company Fit Finder - Where to Work]] (system), [[../../ideation/Connecting the Dots - Non-Obvious Links Between Notes and People]] (system), [[../../ideation/Finding What You Like - Rekindling Passion & Curiosity]] (system), [[../../ideation/Ieum - One Line per Person, Before and After Every Meeting]] (product), [[../../ideation/Insight Capture - Your Interpretation Over the Source File]] (product), [[../../ideation/Keep in Touch - Relationship Chronicle]] (system), [[../../ideation/Private Space - The Bedroom Moved Online]] (music), [[../../ideation/Show Your Way - Instagram for Personal Methods]] (consumer), [[Chronicle_prd]] (product), [[../../research/career/Creative-Tech-Trends]] (career), [[../../research/vibecoding/karpathy-llm-wiki]] (vibecoding)
 - **bridging-structural-holes** → [[../../ideation/Atlas - One Map Over Every App]] (product), [[../../ideation/Connecting the Dots - Non-Obvious Links Between Notes and People]] (system), [[../../research/system/AI-Industry-Map-2026]] (system), [[../../research/system/connecting_the_dot]] (system), [[../../research/system/graph-theory-foundations]] (system), [[../../research/system/graphrag-connection-engine]] (system), [[../../research/system/linking-algorithms-survey]] (system), [[../../research/system/two-kinds-of-connection]] (system)
 - **high-signal-filter** → [[../../ideation/Company Fit Finder - Where to Work]] (system), [[../../ideation/Wine Value Advisor - Fair Price Check for Restaurant Wine Lists]] (system), [[../Michelin Filter]] (system), [[../Trip Guide - Shareable Restaurant Map]] (travel), [[../../research/cooking/selected-restaurants]] (cooking), [[../../research/music/music-social-media]] (music)
 <!-- AUTO-CONCEPTS:END -->

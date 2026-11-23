@@ -13,6 +13,7 @@ Combining several individually-weak signals into one confident decision or ident
 ## Instanced by (auto-generated)
 - [[../ideation/Atlas - One Map Over Every App]] (product)
 - [[../ideation/Been There - Peer Help from Someone Who Lived It]] (system)
+- [[../ideation/Careerbook - One Space per Application, One Thread per Outreach]] (career)
 - [[../ideation/Chronicle - Personal Topic Timeline]] (product)
 - [[../ideation/Company Fit Finder - Where to Work]] (system)
 - [[../ideation/Connecting the Dots - Non-Obvious Links Between Notes and People]] (system)
