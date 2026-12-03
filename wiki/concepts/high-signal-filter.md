@@ -12,7 +12,9 @@ Curating or ranking to surface the *few high-quality items* out of a saturated, 
 <!-- AUTO-INSTANCES:START -->
 ## Instanced by (auto-generated)
 - [[../ideation/Company Fit Finder - Where to Work]] (system)
+- [[../ideation/Dongne - Find Where to Live Around Your Routine]] (system)
 - [[../ideation/Wine Value Advisor - Fair Price Check for Restaurant Wine Lists]] (system)
+- [[../projects/Dongne]] (system)
 - [[../projects/Michelin Filter]] (system)
 - [[../projects/Trip Guide - Shareable Restaurant Map]] (travel)
 - [[../projects/prd/Constellate_prd]] (product)

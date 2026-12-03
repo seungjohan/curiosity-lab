@@ -36,7 +36,7 @@ While there is no direct "Instagram of Music" that dominates the market, several
 
 <!-- AUTO-CONCEPTS:START -->
 ### 🔀 Concepts (auto-generated — do not edit)
-- **high-signal-filter** → [[../../ideation/Company Fit Finder - Where to Work]] (system), [[../../ideation/Wine Value Advisor - Fair Price Check for Restaurant Wine Lists]] (system), [[../../projects/Michelin Filter]] (system), [[../../projects/Trip Guide - Shareable Restaurant Map]] (travel), [[../../projects/prd/Constellate_prd]] (product), [[../cooking/selected-restaurants]] (cooking)
+- **high-signal-filter** → [[../../ideation/Company Fit Finder - Where to Work]] (system), [[../../ideation/Dongne - Find Where to Live Around Your Routine]] (system), [[../../ideation/Wine Value Advisor - Fair Price Check for Restaurant Wine Lists]] (system), [[../../projects/Dongne]] (system), [[../../projects/Michelin Filter]] (system), [[../../projects/Trip Guide - Shareable Restaurant Map]] (travel), [[../../projects/prd/Constellate_prd]] (product), [[../cooking/selected-restaurants]] (cooking)
 <!-- AUTO-CONCEPTS:END -->
 
 ### Analogical ✦ (hand-picked)
